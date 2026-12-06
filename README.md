@@ -6,6 +6,19 @@ Chat with a Gemini-powered agent that lists, reads, creates, and shares your fil
 
 ---
 
+## Documentation
+
+Technical docs live in [`docs/`](docs/README.md), organized with the [Diátaxis framework](https://diataxis.fr/):
+
+- **[Tutorials](docs/tutorials/)** — first run, and proving user isolation end to end
+- **[How-to guides](docs/how-to/)** — run the stack, add a tool, configure Keycloak, troubleshoot, harden for production
+- **[Reference](docs/reference/)** — services, configuration, HTTP/streaming contract, agent tools, security model
+- **[Explanation](docs/explanation/)** — zero-trust isolation, design decisions, SSE streaming, identity & tokens
+
+Plus the long-form [architecture spec](docs/architecture.md), [build article](docs/article.md), and [presentation](docs/presentation.md).
+
+---
+
 ## Architecture & Request Flow
 
 ```mermaid
